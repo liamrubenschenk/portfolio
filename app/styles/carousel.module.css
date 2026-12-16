@@ -2,7 +2,8 @@
 
 /* Carousel */
 .carousel-wrapper :global(.embla) {
-  height: 100%;
+  flex: 1;
+  min-width: 0;
   cursor: grab;
 }
 
@@ -12,17 +13,18 @@
 
 .carousel-wrapper {
   position: relative;
+  display: flex;
   width: 100%;
   aspect-ratio: 1 / 1;
   padding: var(--spacing-medium);
   overflow: hidden;
-  background-color: rgb(from var(--color-background-secondary) r g b / 0.5);
+  background-color: rgb(from var(--color-background-secondary) r g b / 50%);
   border-radius: var(--border-radius-l);
 }
 
 .carousel-track {
   display: flex;
-  height: calc(100% - 2 * var(--spacing-medium));
+  height: 100%;
   touch-action: pan-y;
 }
 
@@ -47,13 +49,13 @@
 /* Dots */
 .carousel-dots {
   position: absolute;
-  right: var(--spacing-medium);
-  bottom: calc(3 * var(--spacing-small));
-  left: var(--spacing-medium);
+  inset: var(--spacing-medium) var(--spacing-medium)
+    calc(3.5 * var(--spacing-small)) var(--spacing-medium);
   display: flex;
   gap: var(--spacing-small);
-  align-items: center;
+  align-items: end;
   justify-content: center;
+  pointer-events: none;
   opacity: 1;
   transition: opacity 0.25s ease-in-out;
 }
