@@ -1,25 +1,24 @@
 {
-  "name": "portfolio",
-  "version": "6.3.5",
-  "private": true,
-  "type": "module",
-  "scripts": {
-    "dev": "next dev --turbopack",
-    "build": "next build",
-    "start": "next start"
-  },
-  "dependencies": {
-    "embla-carousel-react": "^8.6.0",
-    "next": "^16.1.6",
-    "next-sanity": "^12.1.6",
-    "react": "^19.2.4",
-    "react-dom": "^19.2.4",
-    "stylelint-config-standard": "^40.0.0"
-  },
-  "devDependencies": {
-    "eslint": "^9.39.2",
-    "eslint-config-next": "^16.1.6",
-    "stylelint": "^17.3.0",
-    "stylelint-config-recess-order": "^7.7.0"
-  }
+	"name": "portfolio",
+	"version": "6.3.6",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"dev": "next dev --turbopack",
+		"build": "next build",
+		"start": "next start"
+	},
+	"dependencies": {
+		"@biomejs/biome": "^2.6.11",
+		"embla-carousel-react": "^8.6.0",
+		"next": "^16.1.6",
+		"next-sanity": "^13.5.2",
+		"react": "^19.2.4",
+		"react-dom": "^19.2.4",
+		"stylelint-config-standard": "^41.1.0"
+	},
+	"devDependencies": {
+		"stylelint": "^18.2.0",
+		"stylelint-config-recess-order": "^7.7.0"
+	}
 }

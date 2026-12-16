@@ -1,99 +1,99 @@
 /* Globals */
 :root {
-  --spacing-extra-large: 4rem;
-  --spacing-large: 2rem;
-  --spacing-medium: 1rem;
-  --spacing-small: 0.5rem;
-  --spacing-extra-small: 0.25rem;
-  --border-radius-l: 8px;
-  --border-radius-m: 4px;
-  --border-radius-s: 2px;
-  --font-size-large: 18px;
-  --font-size-medium: 14px;
-  --font-size-small: 10px;
-  --font-weight: 400;
-  --line-height-large: 24px;
-  --line-height-medium: 20px;
-  --line-height-small: 16px;
+	--spacing-extra-large: 4rem;
+	--spacing-large: 2rem;
+	--spacing-medium: 1rem;
+	--spacing-small: 0.5rem;
+	--spacing-extra-small: 0.25rem;
+	--border-radius-l: 8px;
+	--border-radius-m: 4px;
+	--border-radius-s: 2px;
+	--font-size-large: 18px;
+	--font-size-medium: 14px;
+	--font-size-small: 10px;
+	--font-weight: 400;
+	--line-height-large: 24px;
+	--line-height-medium: 20px;
+	--line-height-small: 16px;
 }
 
 /* Theming */
 @media (prefers-color-scheme: light) {
-  :root {
-    --color-background-primary: rgb(235 235 240);
-    --color-background-secondary: rgb(216 216 220);
-    --color-dot-inactive: rgb(174 174 178);
-    --color-dot-active: rgb(142 142 147);
-    --color-text-primary: rgb(36 36 38);
-    --color-text-secondary: rgb(84 84 86);
-    --color-text-tertiary: rgb(124 124 128);
-    --color-red: rgb(255 56 60);
-    --color-orange: rgb(255 141 40);
-    --color-yellow: rgb(255 204 0);
-    --color-green: rgb(52 199 89);
-    --color-mint: rgb(0 200 179);
-    --color-teal: rgb(0 195 208);
-    --color-cyan: rgb(0 192 232);
-    --color-blue: rgb(0 136 255);
-    --color-indigo: rgb(97 85 245);
-    --color-purple: rgb(203 48 224);
-    --color-pink: rgb(255 45 85);
-    --color-brown: rgb(172 127 94);
-  }
+	:root {
+		--color-background-primary: rgb(235 235 240);
+		--color-background-secondary: rgb(216 216 220);
+		--color-dot-inactive: rgb(174 174 178);
+		--color-dot-active: rgb(142 142 147);
+		--color-text-primary: rgb(36 36 38);
+		--color-text-secondary: rgb(84 84 86);
+		--color-text-tertiary: rgb(124 124 128);
+		--color-red: rgb(255 56 60);
+		--color-orange: rgb(255 141 40);
+		--color-yellow: rgb(255 204 0);
+		--color-green: rgb(52 199 89);
+		--color-mint: rgb(0 200 179);
+		--color-teal: rgb(0 195 208);
+		--color-cyan: rgb(0 192 232);
+		--color-blue: rgb(0 136 255);
+		--color-indigo: rgb(97 85 245);
+		--color-purple: rgb(203 48 224);
+		--color-pink: rgb(255 45 85);
+		--color-brown: rgb(172 127 94);
+	}
 
-  html {
-    color-scheme: light;
-  }
+	html {
+		color-scheme: light;
+	}
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
-    --color-background-primary: rgb(36 36 38);
-    --color-background-secondary: rgb(54 54 56);
-    --color-dot-inactive: rgb(84 84 86);
-    --color-dot-active: rgb(124 124 128);
-    --color-text-primary: rgb(235 235 240);
-    --color-text-secondary: rgb(174 174 178);
-    --color-text-tertiary: rgb(142 142 147);
-    --color-red: rgb(255 66 69);
-    --color-orange: rgb(255 146 48);
-    --color-yellow: rgb(255 214 0);
-    --color-green: rgb(48 209 88);
-    --color-mint: rgb(0 218 195);
-    --color-teal: rgb(0 210 224);
-    --color-cyan: rgb(60 211 254);
-    --color-blue: rgb(0 145 255);
-    --color-indigo: rgb(109 124 255);
-    --color-purple: rgb(219 52 242);
-    --color-pink: rgb(255 55 95);
-    --color-brown: rgb(183 138 102);
-  }
+	:root {
+		--color-background-primary: rgb(36 36 38);
+		--color-background-secondary: rgb(54 54 56);
+		--color-dot-inactive: rgb(84 84 86);
+		--color-dot-active: rgb(124 124 128);
+		--color-text-primary: rgb(235 235 240);
+		--color-text-secondary: rgb(174 174 178);
+		--color-text-tertiary: rgb(142 142 147);
+		--color-red: rgb(255 66 69);
+		--color-orange: rgb(255 146 48);
+		--color-yellow: rgb(255 214 0);
+		--color-green: rgb(48 209 88);
+		--color-mint: rgb(0 218 195);
+		--color-teal: rgb(0 210 224);
+		--color-cyan: rgb(60 211 254);
+		--color-blue: rgb(0 145 255);
+		--color-indigo: rgb(109 124 255);
+		--color-purple: rgb(219 52 242);
+		--color-pink: rgb(255 55 95);
+		--color-brown: rgb(183 138 102);
+	}
 
-  html {
-    color-scheme: dark;
-  }
+	html {
+		color-scheme: dark;
+	}
 }
 
 /* Reset */
 * {
-  box-sizing: border-box;
-  padding: 0;
-  margin: 0;
+	box-sizing: border-box;
+	padding: 0;
+	margin: 0;
 }
 
 /* Tags */
 html {
-  max-width: 100svw;
+	max-width: 100svw;
 }
 
 body {
-  max-width: 576px;
-  padding: var(--spacing-extra-large) var(--spacing-large);
-  margin: 0 auto;
-  overflow-x: hidden;
-  background: var(--color-background-primary);
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+	max-width: 576px;
+	padding: var(--spacing-extra-large) var(--spacing-large);
+	margin: 0 auto;
+	overflow-x: hidden;
+	background: var(--color-background-primary);
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
 }
 
 /* Text */
@@ -101,62 +101,62 @@ h1,
 h2,
 p,
 a {
-  font-size: var(--font-size-medium);
-  font-weight: var(--font-weight);
-  line-height: var(--line-height-medium);
-  text-wrap: balance;
+	font-size: var(--font-size-medium);
+	font-weight: var(--font-weight);
+	line-height: var(--line-height-medium);
+	text-wrap: balance;
 }
 
 .color-text-primary {
-  color: var(--color-text-primary);
+	color: var(--color-text-primary);
 }
 
 .color-text-secondary {
-  color: var(--color-text-secondary);
+	color: var(--color-text-secondary);
 }
 
 .color-text-tertiary {
-  color: var(--color-text-tertiary);
+	color: var(--color-text-tertiary);
 }
 
 /* Margin */
 .margin-top-extra-large {
-  margin-top: var(--spacing-extra-large);
+	margin-top: var(--spacing-extra-large);
 }
 
 .margin-bottom-extra-large {
-  margin-bottom: var(--spacing-extra-large);
+	margin-bottom: var(--spacing-extra-large);
 }
 
 .margin-top-large {
-  margin-top: var(--spacing-large);
+	margin-top: var(--spacing-large);
 }
 
 .margin-bottom-large {
-  margin-bottom: var(--spacing-large);
+	margin-bottom: var(--spacing-large);
 }
 
 /* Padding */
 .padding-top-large {
-  padding-top: var(--spacing-large);
+	padding-top: var(--spacing-large);
 }
 
 .padding-bottom-large {
-  padding-bottom: var(--spacing-large);
+	padding-bottom: var(--spacing-large);
 }
 
 .padding-top-medium {
-  padding-top: var(--spacing-medium);
+	padding-top: var(--spacing-medium);
 }
 
 .padding-bottom-medium {
-  padding-bottom: var(--spacing-medium);
+	padding-bottom: var(--spacing-medium);
 }
 
 .padding-top-small {
-  padding-top: var(--spacing-small);
+	padding-top: var(--spacing-small);
 }
 
 .padding-bottom-small {
-  padding-bottom: var(--spacing-small);
+	padding-bottom: var(--spacing-small);
 }

@@ -1,12 +1,20 @@
 {
-  "name": "Liam Schenk",
-  "short_name": "Liam Schenk",
-  "icons": [
-    { "src": "/metadata/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
-    { "src": "/metadata/icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "/metadata/icon-512.png", "sizes": "512x512", "type": "image/png" }
-  ],
-  "theme_color": "#242426",
-  "background_color": "#ebebf0",
-  "display": "standalone"
+	"name": "Liam Schenk",
+	"short_name": "Liam Schenk",
+	"icons": [
+		{
+			"src": "/metadata/apple-touch-icon.png",
+			"sizes": "180x180",
+			"type": "image/png"
+		},
+		{
+			"src": "/metadata/icon-192.png",
+			"sizes": "192x192",
+			"type": "image/png"
+		},
+		{ "src": "/metadata/icon-512.png", "sizes": "512x512", "type": "image/png" }
+	],
+	"theme_color": "#242426",
+	"background_color": "#ebebf0",
+	"display": "standalone"
 }
